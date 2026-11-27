@@ -111,7 +111,19 @@ footer{padding:30px 0;border-top:1px solid #222;color:#777;font-size:13px}
 <section id="work"><div class="container">
 <div class="section-head"><div><div class="eyebrow">Selected work</div><h2>My portfolio.</h2></div><p class="muted">Add your real videos here.</p></div>
 <div class="work">
-<div class="work-card"><div class="work-art"><div><div class="work-title">Instagram Reel</div><div class="tag">Short-form / Social</div></div></div><div class="playmini">▶</div></div>
+<div class="work-card">
+  <div class="work-art">
+    <div>
+      <div class="work-title">Instagram Reel</div>
+      <div class="tag">Short-form / Social</div>
+    </div>
+  </div>
+  <button class="playmini" id="instagramReelPlay" type="button">▶</button>
+</div>
+
+<video id="instagramReelVideo" controls playsinline preload="metadata" style="display:none;width:100%;border-radius:16px;margin-top:12px;">
+  <source src="rocki.mp4" type="video/mp4">
+</video>
 <div class="work-card"><div class="work-art"><div><div class="work-title">Cinematic Story</div><div class="tag">Storytelling / Film</div></div></div><div class="playmini">▶</div></div>
 <div class="work-card"><div class="work-art"><div><div class="work-title">AI Video</div><div class="tag">AI / Creative</div></div></div><div class="playmini">▶</div></div>
 <div class="work-card"><div class="work-art"><div><div class="work-title">YouTube Edit</div><div class="tag">Long-form / YouTube</div></div></div><div class="playmini">▶</div></div>
@@ -153,6 +165,15 @@ playButton.addEventListener("click", function() {
   preview.style.display = "none";
   video.style.display = "block";
   video.play();
+});
+</script>
+<script>
+const instagramReelPlay = document.getElementById("instagramReelPlay");
+const instagramReelVideo = document.getElementById("instagramReelVideo");
+
+instagramReelPlay.addEventListener("click", function () {
+  instagramReelVideo.style.display = "block";
+  instagramReelVideo.play();
 });
 </script>
 </body>

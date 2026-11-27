@@ -144,5 +144,16 @@ footer{padding:30px 0;border-top:1px solid #222;color:#777;font-size:13px}
 </div></div></section>
 
 <footer><div class="container" style="display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap"><span>© 2026 NV Visuals</span><span>Video Editing • AI Creation • Visual Storytelling</span></div></footer>
+<script>
+const playButton = document.getElementById("showreelPlay");
+const preview = document.getElementById("showreelPreview");
+const video = document.getElementById("showreelVideo");
+
+playButton.addEventListener("click", function() {
+  preview.style.display = "none";
+  video.style.display = "block";
+  video.play();
+});
+</script>
 </body>
 </html>
